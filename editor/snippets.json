@@ -1,0 +1,12 @@
+{
+  "meter_consumption": {
+    "prefix": "meter_consumption",
+    "body": "meter_consumption(${1:previous}, ${2:current}, ${3:modulus})",
+    "description": "Meter Consumption \u00b7 Compute consumption between two readings on a wrapping meter, assuming at most one wrap. Modulus is one beyond the largest reading."
+  },
+  "Import meter_consumption": {
+    "prefix": "use_meter_consumption",
+    "body": "use vendor::meter_consumption::meter_consumption;",
+    "description": "Import the installed Meter Consumption module"
+  }
+}
