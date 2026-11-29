@@ -6,6 +6,9 @@ Compute consumption between two readings on a wrapping meter, assuming at most o
 
 Commerce, allocation and measurement · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-meter-consumption](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-meter-consumption.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-meter-consumption)
+
 ## Function
 
 ```blyx
